@@ -39,3 +39,12 @@
 - 真實引擎驗證：執行 `node scripts/verify-scan-targets.mjs`，輸出 `test-results/real-mindar-targets.json`（測試目錄可能被 Playwright 清理，可重跑）。
 - 手機版截圖與版面檢查：`../output/chiayi-integration-2026-11-14/`。
 - 官方編譯流程參考：https://github.com/hiukim/mind-ar-js-doc/blob/master/docs/core-api.md
+
+## 2026-11-26 視覺更新合併
+
+- 合併 Tina `feat/chiayi-game-update-pr` 的 `f7d722c`，包含新版美術、文字設定、三片老屋拼圖、眷村答案及兌換紀錄。
+- 解決 README、Question、Scan 與 E2E 測試衝突；現有七張 AR 目標、關卡限定辨識、感測權限處理、點按顯現與拖曳事件清理均保留。
+- 新版 S 鍵測試捷徑僅在開發模式啟用；正式版不可略過掃描或搖動關卡。移除畫面上的測試按鈕。
+- README 字體選項依實作修正為黑體與明體。
+- 合併後 7 個單元測試、20 個正式建置瀏覽器測試全通過；Vite 正式建置成功。
+- 本次範圍為合併及部署此版；遊戲開始前載入所有圖片的新增需求尚未實作。真機相機與展場驗收仍須另外進行。
