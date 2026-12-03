@@ -353,6 +353,7 @@ button {
   width: 100%;
   height: auto;
   pointer-events: none;
+  filter: drop-shadow(0 3px 6px rgba(62, 43, 28, 0.14));
 }
 .zoneDoneMark {
   position: absolute;
@@ -371,29 +372,29 @@ button {
   box-shadow: 0 4px 10px rgba(239, 104, 114, 0.4);
 }
 .zs-daily {
-  left: 34%;
-  top: 2.5%;
-  width: 32%;
+  left: 35.5%;
+  top: 4.5%;
+  width: 29%;
 }
 .zs-home {
-  left: 8.5%;
-  top: 29.5%;
-  width: 34.5%;
+  left: 10%;
+  top: 31%;
+  width: 31%;
 }
 .zs-food {
-  left: 52.5%;
-  top: 29%;
-  width: 42%;
+  left: 54%;
+  top: 30.5%;
+  width: 38.5%;
 }
 .zs-craft {
-  left: 11%;
-  top: 64%;
-  width: 36%;
+  left: 12.5%;
+  top: 64.5%;
+  width: 33%;
 }
 .zs-store {
-  left: 53%;
-  top: 65.5%;
-  width: 36.5%;
+  left: 54%;
+  top: 66%;
+  width: 33.5%;
 }
 
 .mapHint {
@@ -1162,10 +1163,7 @@ button {
 }
 .portraitWrap {
   flex: 1;
-  min-height: 120px;
-  display: flex;
-  align-items: flex-end;
-  justify-content: center;
+  min-height: 110px;
   background: transparent;
   border: none;
   border-radius: 0;
@@ -1178,24 +1176,28 @@ button {
   overflow: visible;
 }
 .portraitSprite {
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  transform: translateX(-50%);
   display: block;
   width: auto;
   height: auto;
-  max-width: 86%;
-  max-height: min(360px, 50svh);
+  max-width: 82%;
+  max-height: min(295px, calc(100% + 24px));
   object-fit: contain;
 }
 .portraitSprite.playerPortrait {
-  max-height: min(390px, 53svh);
-  margin-bottom: -86px;
+  bottom: -120px;
+  max-height: min(390px, calc(100% + 106px));
 }
 .portraitSprite.jiaboPortrait {
-  max-height: min(315px, 44svh);
-  margin-bottom: -52px;
+  bottom: -36px;
+  max-height: min(265px, calc(100% + 22px));
 }
 .portraitSprite.taoxiPortrait {
-  max-height: min(215px, 31svh);
-  margin-bottom: 12px;
+  bottom: 10px;
+  max-height: min(195px, calc(100% - 16px));
 }
 .dialogueBox {
   position: relative;
@@ -1658,16 +1660,16 @@ button:disabled {
     width: min(68%, 275px);
   }
   .portraitSprite.playerPortrait {
-    max-height: 44svh;
-    margin-bottom: -56px;
+    bottom: -104px;
+    max-height: min(345px, calc(100% + 90px));
   }
   .portraitSprite.jiaboPortrait {
-    max-height: 36svh;
-    margin-bottom: -34px;
+    bottom: -28px;
+    max-height: min(230px, calc(100% + 16px));
   }
   .portraitSprite.taoxiPortrait {
-    max-height: 26svh;
-    margin-bottom: 8px;
+    bottom: 8px;
+    max-height: min(175px, calc(100% - 14px));
   }
   .dialogueBox {
     height: clamp(224px, 38svh, 256px);

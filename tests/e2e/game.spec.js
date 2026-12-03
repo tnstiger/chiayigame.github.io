@@ -252,7 +252,7 @@ test("five zone journeys award stamps once and unlock stories and rewards", asyn
       await page.getByRole("textbox", { name: "空軍" }).fill("復國新村");
       await page.getByRole("button", { name: "送出" }).click();
       await expect(page.locator(".feedback")).toContainText("再觀察一下");
-      await page.getByRole("textbox", { name: "陸軍" }).fill("復興新村");
+      await page.getByRole("textbox", { name: "陸軍" }).fill("復國新村");
       await page.getByRole("textbox", { name: "空軍" }).fill("建國二村");
       await page.getByRole("button", { name: "送出" }).click();
     } else {

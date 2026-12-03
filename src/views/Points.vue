@@ -66,8 +66,7 @@ const redeemedTimeText = computed(() => {
       <div class="rewardBox">
         <h3>集滿五章可兌換</h3>
         <p>
-          完成五個展區任務後，可憑集點頁至服務台兌換紀念小禮。此頁為 Demo
-          的獎勵兌換參考。
+          完成五個展區任務後，可憑集點頁至服務台兌換紀念小禮。每人限兌換一次。
         </p>
         <span class="rewardStatus" :class="{ redeemed: game.redeemed }">{{
           game.redeemed

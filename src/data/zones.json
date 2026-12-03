@@ -93,7 +93,7 @@
             "label": "陸軍",
             "caption": "陸軍軍徽",
             "image": "assets/img/emblem-army.jpg",
-            "answer": ["復興新村"]
+            "answer": ["復國新村"]
           },
           {
             "label": "空軍",
@@ -102,7 +102,7 @@
             "answer": ["建國二村"]
           }
         ],
-        "ok": "答對了！陸軍是復興新村，空軍是建國二村。"
+        "ok": "答對了！陸軍是復國新村，空軍是建國二村。"
       },
       {
         "type": "multitext",
